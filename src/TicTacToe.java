@@ -2,7 +2,7 @@ import java.util.Arrays;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-public class Geeks {
+public class TicTacToe {
     static  String[] board;
     static  String turn;
 
